@@ -1,0 +1,8 @@
+gradio
+anthropic
+elevenlabs
+pdfplumber
+python-pptx
+matplotlib
+pillow
+python-dotenv
